@@ -35,7 +35,7 @@ the program sends nothing of its own.
    [releases page](https://github.com/eljouan/jnet-packet-pro/releases/latest) and unzip it.
 3. Run `JNET-Packet-Pro.exe`. No installation is needed.
 
-On first launch Windows may show "Windows protected your PC", because the program is new and not yet signed.
+On first launch Windows may show "Windows protected your PC", because the program is new and its "EJ Works" signature is self-issued.
 Click **More info**, then **Run anyway**.
 
 To check the download, compare its SHA-256 with the `SHA256SUMS` file of the release:
