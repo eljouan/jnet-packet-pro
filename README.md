@@ -31,7 +31,7 @@ the program sends nothing of its own.
 ## Install
 
 1. Install [Npcap](https://npcap.com) (free) with its default options. It lets Windows programs capture traffic.
-2. Download `JNET-Packet-Pro-0.1.0-beta-windows-x64.zip` from the
+2. Download `JNET-Packet-Pro-0.1.1-beta-windows-x64.zip` from the
    [releases page](https://github.com/eljouan/jnet-packet-pro/releases/latest) and unzip it.
 3. Run `JNET-Packet-Pro.exe`. No installation is needed.
 
@@ -41,7 +41,7 @@ Click **More info**, then **Run anyway**.
 To check the download, compare its SHA-256 with the `SHA256SUMS` file of the release:
 
 ```
-Get-FileHash .\JNET-Packet-Pro-0.1.0-beta-windows-x64.zip -Algorithm SHA256
+Get-FileHash .\JNET-Packet-Pro-0.1.1-beta-windows-x64.zip -Algorithm SHA256
 ```
 
 ## Screenshots
@@ -54,17 +54,19 @@ Get-FileHash .\JNET-Packet-Pro-0.1.0-beta-windows-x64.zip -Algorithm SHA256
 
 ## Command line
 
+`JNET-Packet-Pro-CLI.exe`, in the same download, is the same program for the command prompt, PowerShell and scripts.
+
 ```
-JNET-Packet-Pro.exe --list                                   list capture interfaces
-JNET-Packet-Pro.exe --live 1 --seconds 60 --stats            capture 60 s on interface 1, print a summary
-JNET-Packet-Pro.exe --live 1 --bpf "port 53" --write dns.pcap
-JNET-Packet-Pro.exe --read capture.pcap --filter "tls" --limit 50
-JNET-Packet-Pro.exe --help
+JNET-Packet-Pro-CLI.exe --list --lang en                         list capture interfaces
+JNET-Packet-Pro-CLI.exe --live 1 --seconds 60 --stats --lang en  capture 60 s on interface 1, print a summary
+JNET-Packet-Pro-CLI.exe --live 1 --bpf "port 53" --write dns.pcap
+JNET-Packet-Pro-CLI.exe --read capture.pcap --filter "tls" --limit 50
+JNET-Packet-Pro-CLI.exe --help --lang en
 ```
 
 ## Status
 
-Version 0.1.0 is a beta. It has been tested on Windows 11 with live captures and capture files. Very large captures
+Version 0.1.1 is a beta. It has been tested on Windows 11 with live captures and capture files. Very large captures
 and Linux have not been tested yet.
 
 ## Report a problem or ask for a feature
