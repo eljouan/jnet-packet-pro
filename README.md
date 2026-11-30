@@ -89,4 +89,4 @@ Free for any use, personal or professional. The program is distributed as an exe
 
 ---
 
-Made by [El Mehdi Jouan](https://jouan.us) · EJ Works
+Made by [El Mehdi Jouan](https://eljouan.com) · EJ Works
