@@ -1,0 +1,45 @@
+name: Problem
+description: Something does not work as expected.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you got instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: JNET Packet Pro version
+      description: Shown in About, or with JNET-Packet-Pro.exe --version
+      placeholder: 0.1.0-beta
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: input
+    id: npcap
+    attributes:
+      label: Npcap version
+      placeholder: "1.80"
+  - type: dropdown
+    id: source
+    attributes:
+      label: Where does it happen
+      options:
+        - Live capture
+        - Opening a pcap or pcapng file
+        - Command line
+        - Other
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Error message, screenshot. Do not attach captures containing private data.

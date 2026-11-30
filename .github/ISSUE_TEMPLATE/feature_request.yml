@@ -1,0 +1,15 @@
+name: Feature request
+description: Suggest a new feature or a protocol to decode.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What you need
+      description: The problem you want to solve on your network.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How it could work
