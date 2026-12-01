@@ -31,17 +31,32 @@ the program sends nothing of its own.
 ## Install
 
 1. Install [Npcap](https://npcap.com) (free) with its default options. It lets Windows programs capture traffic.
-2. Download `JNET-Packet-Pro-0.1.1-beta-windows-x64.zip` from the
+2. Download `JNET-Packet-Pro-0.1.2-beta-windows-x64.zip` from the
    [releases page](https://github.com/eljouan/jnet-packet-pro/releases/latest) and unzip it.
 3. Run `JNET-Packet-Pro.exe`. No installation is needed.
 
 On first launch Windows may show "Windows protected your PC", because the program is new and its "EJ Works" signature is self-issued.
 Click **More info**, then **Run anyway**.
 
+## Quick start
+
+The **Quick start** window opens the first time you run the program (button **Quick start** at the top right afterwards).
+
+![Quick start](screens/quick-start.png)
+
+1. Install Npcap, then start JNET Packet Pro.
+2. Pick the network interface that carries your IP address (Wi-Fi or Ethernet).
+3. Click **Start capture**. A capture filter is optional, for example `port 53` or `host 192.168.1.1`.
+4. Click a packet to see each field and its bytes. The **Network map**, **Conversations**, **Alerts** and **Statistics** tabs give the overview.
+5. Type a display filter such as `dns`, `tcp.port == 443` or `ip.addr == 192.168.1.20`. **Save** writes a `.pcap` file.
+6. No traffic to look at yet? **See a demo session** in the Quick start window loads a sample.
+
+Guide on the website: [eljouan.com/upstream/en/jnet-packet-pro](https://eljouan.com/upstream/en/jnet-packet-pro/#quick-start).
+
 To check the download, compare its SHA-256 with the `SHA256SUMS` file of the release:
 
 ```
-Get-FileHash .\JNET-Packet-Pro-0.1.1-beta-windows-x64.zip -Algorithm SHA256
+Get-FileHash .\JNET-Packet-Pro-0.1.2-beta-windows-x64.zip -Algorithm SHA256
 ```
 
 ## Screenshots
@@ -66,8 +81,18 @@ JNET-Packet-Pro-CLI.exe --help --lang en
 
 ## Status
 
-Version 0.1.1 is a beta. It has been tested on Windows 11 with live captures and capture files. Very large captures
+Version 0.1.2 is a beta. It has been tested on Windows 11 with live captures and capture files. Very large captures
 and Linux have not been tested yet.
+
+## Versions
+
+Every version stays available on the [releases page](https://github.com/eljouan/jnet-packet-pro/releases).
+The website always shows the latest one.
+
+| Version | Date | What changed |
+|---|---|---|
+| [0.1.2-beta](https://github.com/eljouan/jnet-packet-pro/releases/tag/v0.1.2-beta) | 2026-12-01 | Quick start window, expanded About window, website moved to eljouan.com. |
+| [0.1.1-beta](https://github.com/eljouan/jnet-packet-pro/releases/tag/v0.1.1-beta) | 2026-11-30 | Command line executable, output kept when redirected, translated command line help, visible About links. |
 
 ## Report a problem or ask for a feature
 
